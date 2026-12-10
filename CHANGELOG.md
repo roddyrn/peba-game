@@ -1,5 +1,10 @@
 # Histórico
 
+## 0.18.0
+- Chegada com pórtico FINISH, três fileiras quadriculadas e bandeiras; acostamento de 2,5 m por lado com redução de aderência e velocidade, disponível para ultrapassagem.
+- Modo espectador após término individual até três finalistas (limite de 110 s); pódio com prêmios, fogos e champanhe. Multiplayer mantém consolidação de todos e premiação por pontos.
+- Sintaxe e ordenação isolada do pódio verificadas. Homologação visual e de desempenho pendentes.
+
 ## 0.17.2
 - Corrigida colisão de nomes entre accept() dos sensores e accept() do multiplayer. Funções renomeadas e chamadas revisadas.
 - Teste de regressão isolado com dados reais de orientação e aceleração: três leituras válidas e variação angular confirmada. Homologação física pendente.
