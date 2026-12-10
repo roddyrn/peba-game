@@ -1,5 +1,11 @@
 # Histórico
 
+## 0.19.0 — integração experimental Babylon.js
+- Motor gráfico opcional nos ajustes, com clássico como padrão e fallback automático. Babylon.js carregado sob demanda via CDN versionado.
+- Garagem com PBR, rodas detalhadas e iluminação; Patagônia com texturas procedurais, sombras no perfil alto, cenário, pórtico, bônus e veículos sincronizados à física existente.
+- Demais circuitos permanecem no clássico. Malhas ainda procedurais; modelos GLB profissionais, efeitos avançados e homologação mobile reservados às etapas posteriores.
+- Sintaxe JavaScript verificada; execução WebGL Babylon e FPS não homologados em aparelho real.
+
 ## 0.18.1
 - Tempo limite proporcional à extensão e à dificuldade; prazo multiplayer alinhado.
 - Cutscene exclusiva de vitória local após conclusão e classificação em primeiro lugar, carro em rotação, prêmio, fogos, champanhe e opção de pular. Pódio normal estático; proteção contra reapresentação multiplayer.
