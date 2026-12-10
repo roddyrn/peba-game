@@ -1,5 +1,12 @@
 # Histórico
 
+## 0.16.7
+- Diagnóstico de eventos e permissões, reinstalação de listeners, fallback GravitySensor quando suportado e teste independente com permissões separadas.
+- Sintaxe validada; leitura física pendente.
+
+## 0.16.6
+- Largada multiplayer, confirmação de prontidão e sincronização de início.
+
 ## 0.16.5
 - Pistas mais largas (12,4 a 16 m), grid espaçado, trajetórias por faixa e tentativa de ultrapassagem com controle de distância entre rivais; obstáculos afastados da pista.
 - Restaurada leitura direta beta/gamma e aceleração lateral do protótipo 0.3; inversão preservada, atualizações do indicador limitadas e prioridade do controle manual.
