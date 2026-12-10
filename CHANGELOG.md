@@ -1,5 +1,10 @@
 # Histórico
 
+## 0.16.0
+- Campeonato P2P WebRTC coordenado pelo anfitrião, sem Firebase, servidor de sinalização, STUN ou TURN.
+- QR local, links de convite/resposta, elenco fixo, prontidão coletiva, resultados e backups locais.
+- Sintaxe validada; homologação real de conexões e QR pendente.
+
 ## 0.15.0
 - Integração Firebase Authentication anônimo e Realtime Database, configuração guiada no menu MULTI, descoberta de salas e retomada por identidade Firebase.
 - Posições em nuvem a 4 Hz; WebRTC ainda pendente. Regras iniciais de acesso e configuração compartilhada opcional.
