@@ -1,5 +1,10 @@
 # Histórico
 
+## 0.7.0
+- Refinamento visual de carrocerias, faróis, pintura e instrumentos.
+- Integração com a versão 0.6.0, preservando campeonato, danos e reparos, seis veículos e seis circuitos.
+- Validação sintática JavaScript; teste em dispositivos reais pendente.
+
 ## 0.6.0
 - Seis veículos e seis etapas com desbloqueio por pódio.
 - Afinidade por cinco superfícies, danos persistentes em quatro seções, reparos individuais e completos.
