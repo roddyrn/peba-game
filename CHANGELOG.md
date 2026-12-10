@@ -1,5 +1,11 @@
 # Histórico
 
+## 0.9.0
+- Garagem com navegação por abas, câmera superior e rotação por arraste.
+- Malhas abertas com 694–734 triângulos e LOD de 196 triângulos para adversários.
+- Qualidade adaptativa, resolução reduzida no modo leve, miniaturas em cache e ilustrações dos seis circuitos.
+- Validação sintática e contagem de geometria; testes de FPS e visuais em aparelhos pendentes.
+
 ## 0.8.0
 - Seis malhas automotivas com perfis distintos, carroceria arredondada, cabine, rodas, aros, raios, retrovisores e iluminação.
 - Geometria compartilhada entre garagem, miniaturas e corrida; materiais e instrumentos refinados.
