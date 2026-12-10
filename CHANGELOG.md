@@ -1,5 +1,10 @@
 # Histórico
 
+## 0.20.0
+- Novas malhas curvas procedurais independentes para 12 classes de veículos no Babylon.js; dimensões físicas preservadas. Ainda não são assets GLB profissionais.
+- Motor avançado habilitado nos oito circuitos; exclusão de montanhas próximas ao corredor da pista, câmera revisada, regras costeiras compartilhadas, barcos e embarcações.
+- Sintaxe validada; execução visual, desempenho e ausência de interseções ainda precisam de homologação em aparelho real.
+
 ## 0.19.0 — integração experimental Babylon.js
 - Motor gráfico opcional nos ajustes, com clássico como padrão e fallback automático. Babylon.js carregado sob demanda via CDN versionado.
 - Garagem com PBR, rodas detalhadas e iluminação; Patagônia com texturas procedurais, sombras no perfil alto, cenário, pórtico, bônus e veículos sincronizados à física existente.
