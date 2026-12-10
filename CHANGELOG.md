@@ -1,5 +1,10 @@
 # Histórico
 
+## 0.16.5
+- Pistas mais largas (12,4 a 16 m), grid espaçado, trajetórias por faixa e tentativa de ultrapassagem com controle de distância entre rivais; obstáculos afastados da pista.
+- Restaurada leitura direta beta/gamma e aceleração lateral do protótipo 0.3; inversão preservada, atualizações do indicador limitadas e prioridade do controle manual.
+- HUD inicializado na largada e no reinício. Sintaxe validada; sensores e comportamento dos rivais em dispositivos reais pendentes.
+
 ## 0.16.4
 - Código de conexão copiável junto ao QR, entrada direta na tela MULTI e na resposta do anfitrião, compatível com links anteriores e espaços/quebras de linha. Fallback de cópia manual.
 - Sintaxe verificada; homologação entre aparelhos pendente.
