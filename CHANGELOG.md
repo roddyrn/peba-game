@@ -1,5 +1,10 @@
 # Histórico
 
+## 0.8.0
+- Seis malhas automotivas com perfis distintos, carroceria arredondada, cabine, rodas, aros, raios, retrovisores e iluminação.
+- Geometria compartilhada entre garagem, miniaturas e corrida; materiais e instrumentos refinados.
+- Validação sintática e verificação de coordenadas finitas das seis malhas; homologação visual e desempenho pendentes.
+
 ## 0.7.0
 - Refinamento visual de carrocerias, faróis, pintura e instrumentos.
 - Integração com a versão 0.6.0, preservando campeonato, danos e reparos, seis veículos e seis circuitos.
