@@ -4,3 +4,6 @@ CC0 sources: https://tevy.dev/models/rally-car (v1), https://tevy.dev/models/sup
 
 ## 0.2.0
 Terrain normals corrected, subdivided terrain, textured shoulders, continuous distant ridges, vegetation exclusion and distance culling, camera and HUD corrections. Existing external vehicle and spruce assets retained. Syntax validated; visual and FPS device testing pending.
+
+## 0.3.0
+Independent dynamics module reborn-physics.js: fixed 120 Hz steps, distinct mass/drive/brake/traction profiles, friction-circle approximation, grade, drag, lateral slip, sprung visual body roll/pitch/heave, smooth camera and surface HUD. Isolated numerical test: 10 s Rally acceleration 44.62 m/s; after 2 s braking 25.78 m/s; 5 s gravel 26.91 m/s vs grass 23.12 m/s; finite state. GLB wheel articulation and actual mobile rendering not verified. No opponents or multiplayer yet.
