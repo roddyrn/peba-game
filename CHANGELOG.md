@@ -1,5 +1,9 @@
 # Histórico
 
+## 0.16.4
+- Código de conexão copiável junto ao QR, entrada direta na tela MULTI e na resposta do anfitrião, compatível com links anteriores e espaços/quebras de linha. Fallback de cópia manual.
+- Sintaxe verificada; homologação entre aparelhos pendente.
+
 ## 0.16.3
 - Permissão de sensores solicitável novamente mesmo quando preferência de inclinação está ativa; diagnóstico, fallback manual e recuperação após voltar ao jogo.
 - Fluxo QR em duas etapas explícitas, leitura em resolução maior e encerramento da câmera ao trocar de aba.
