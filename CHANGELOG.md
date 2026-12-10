@@ -1,5 +1,10 @@
 # Histórico
 
+## 0.18.1
+- Tempo limite proporcional à extensão e à dificuldade; prazo multiplayer alinhado.
+- Cutscene exclusiva de vitória local após conclusão e classificação em primeiro lugar, carro em rotação, prêmio, fogos, champanhe e opção de pular. Pódio normal estático; proteção contra reapresentação multiplayer.
+- Sintaxe e cálculo de tempo verificados; homologação visual e multiplayer pendentes.
+
 ## 0.18.0
 - Chegada com pórtico FINISH, três fileiras quadriculadas e bandeiras; acostamento de 2,5 m por lado com redução de aderência e velocidade, disponível para ultrapassagem.
 - Modo espectador após término individual até três finalistas (limite de 110 s); pódio com prêmios, fogos e champanhe. Multiplayer mantém consolidação de todos e premiação por pontos.
