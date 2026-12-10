@@ -1,5 +1,12 @@
 # Histórico
 
+## 0.6.0
+- Seis veículos e seis etapas com desbloqueio por pódio.
+- Afinidade por cinco superfícies, danos persistentes em quatro seções, reparos individuais e completos.
+- Inclinação com inversão horizontal, garagem com carrossel e visualização giratória.
+- Relevos mais fortes, terrenos laterais, construções, água e trânsito na etapa final.
+- Validação sintática; homologação física e gráfica pendente.
+
 ## 0.5.0
 - Incorpora a interface 0.4: gauges, garagem redesenhada e ajustes de sensibilidade e resposta.
 - Recalibração de inclinação por orientação e retorno aos controles manuais quando não há leitura recente.
