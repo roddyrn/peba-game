@@ -1,5 +1,10 @@
 # Histórico
 
+## 0.15.0
+- Integração Firebase Authentication anônimo e Realtime Database, configuração guiada no menu MULTI, descoberta de salas e retomada por identidade Firebase.
+- Posições em nuvem a 4 Hz; WebRTC ainda pendente. Regras iniciais de acesso e configuração compartilhada opcional.
+- Validação sintática concluída; implantação Firebase, teste de regras e testes reais pendentes.
+
 ## 0.14.0
 - Servidor LAN sem dependências, salas listadas, até dez jogadores, elenco fixado na primeira largada, prontidão obrigatória e histórico persistente.
 - Removida a sinalização manual por convite. Modo individual permanece no Pages.
