@@ -16,3 +16,6 @@ Acesso: https://roddyrn.github.io/peba-game/ — HUD responsivo, ajustes de dire
 
 ## 0.6.0
 Campeonato de seis etapas; termine entre os três primeiros para liberar a próxima. Danos e reparos por veículo persistem localmente. A inversão de eixo horizontal pode ser configurada na garagem.
+
+## Multiplayer LAN 0.14.0
+Instale Node.js, clone/atualize o repositório e execute `node server.cjs` no computador da rede. Abra em todos os celulares o mesmo endereço HTTP impresso no terminal (porta 8080). Permita a porta no firewall somente na rede privada. Não exponha a porta à internet. A lista de salas é compartilhada pelo servidor; não há convites. A carreira é armazenada em careers.json e a credencial de cada participante no navegador. Preserve ambos para retomar. O modo individual permanece no Pages. HTTP local pode impedir sensores em alguns navegadores; controles manuais permanecem disponíveis. O progresso multiplayer é por etapa e pontuação, não inclui economia/oficina persistente. Se uma etapa for interrompida, repita-a com todos os integrantes.
