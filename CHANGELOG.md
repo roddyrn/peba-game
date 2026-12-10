@@ -1,5 +1,10 @@
 # Histórico
 
+## 0.16.1
+- Reparos 75% mais baratos, upgrades 35% mais baratos em todos os níveis, arredondamento em moedas inteiras.
+- Oficina identifica veículo selecionado; upgrades e danos permanecem individuais e todos os carros disponíveis no single player. Progresso existente preservado.
+- Sintaxe e cálculo de preços verificados.
+
 ## 0.16.0
 - Campeonato P2P WebRTC coordenado pelo anfitrião, sem Firebase, servidor de sinalização, STUN ou TURN.
 - QR local, links de convite/resposta, elenco fixo, prontidão coletiva, resultados e backups locais.
