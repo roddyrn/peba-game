@@ -1,5 +1,9 @@
 # Histórico
 
+## 0.17.1
+- Autorizações de movimento e orientação em gestos separados, prioridade ao acelerômetro, cálculo de inclinação por vetor de gravidade e preservação do neutro ao largar.
+- Sintaxe e cálculo angular com amostra real verificados. Homologação física no jogo pendente.
+
 ## 0.17.0
 - Colisões por dimensões dos veículos, separação iterativa, impulsos e danos por seção; adversários e trânsito também participam.
 - Deformação procedural das malhas danificadas, sem novos polígonos. Dados de dano enviados no multiplayer; colisões remotas locais ainda não são autoritativas.
