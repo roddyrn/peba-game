@@ -1,5 +1,12 @@
 # Histórico
 
+## 0.11.0
+- Minimapa translúcido com jogador, adversários, reparos, chegada e distância restante; prévia animada de etapas em Canvas.
+- Dois reparos aleatórios por corrida, cada um recupera até 25 pontos de dano do componente mais afetado.
+- Três dificuldades persistentes, bloqueadas após a primeira largada; migração de carreiras antigas para Profissional.
+- Oito etapas, incluindo duas novas pistas asfaltadas; chegada quadriculada, cenários rurais e costeiros, efeitos de velocidade.
+- Validação sintática concluída; homologação visual e de desempenho pendentes.
+
 ## 0.10.0
 - Doze perfis de veículo, incluindo clássico boxer, esportivo traseiro, roadster, hot rod V8, monoposto e buggy tubular.
 - Malhas externas de 334–446 triângulos e variantes simplificadas de 202–284; pneus de diâmetros e larguras distintos, detalhes de cockpit, motor, teto solar e pintura.
