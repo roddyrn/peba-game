@@ -1,5 +1,10 @@
 # Histórico
 
+## 0.17.0
+- Colisões por dimensões dos veículos, separação iterativa, impulsos e danos por seção; adversários e trânsito também participam.
+- Deformação procedural das malhas danificadas, sem novos polígonos. Dados de dano enviados no multiplayer; colisões remotas locais ainda não são autoritativas.
+- Física em subpassos de até 1/60 s. Sintaxe e teste isolado de contato traseiro e deformação aprovados; homologação visual e FPS pendentes.
+
 ## 0.16.7
 - Diagnóstico de eventos e permissões, reinstalação de listeners, fallback GravitySensor quando suportado e teste independente com permissões separadas.
 - Sintaxe validada; leitura física pendente.
