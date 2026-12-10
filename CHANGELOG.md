@@ -1,5 +1,10 @@
 # Histórico
 
+## 0.16.3
+- Permissão de sensores solicitável novamente mesmo quando preferência de inclinação está ativa; diagnóstico, fallback manual e recuperação após voltar ao jogo.
+- Fluxo QR em duas etapas explícitas, leitura em resolução maior e encerramento da câmera ao trocar de aba.
+- Sintaxe validada; teste em iPhone e Android pendente. Bluetooth não implementado devido às restrições do navegador.
+
 ## 0.16.2
 - Tela multiplayer simplificada: Criar sala e Ler QR Code; nickname solicitado no fluxo, convite gerado automaticamente, resposta interpretada sem botão de aceitar.
 - Convite pendente preservado; mensagens de erro específicas; leitor QR local com fallback jsQR para iOS; opções avançadas recolhidas.
