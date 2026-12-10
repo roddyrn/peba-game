@@ -1,5 +1,10 @@
 # Histórico
 
+## 0.12.0
+- Showroom WebGL com buffer de profundidade, geometria de rodas sem faces sobrepostas, remoção de detalhes coplanares e triângulos degenerados.
+- Textura de terreno de 64×64 com mipmaps, iluminação e paleta mais discretas; redução de resolução, faixas de terreno e efeitos no modo leve.
+- Validação sintática e coordenadas das 12 malhas; teste visual, compilação de shaders em dispositivos reais e FPS pendentes.
+
 ## 0.11.0
 - Minimapa translúcido com jogador, adversários, reparos, chegada e distância restante; prévia animada de etapas em Canvas.
 - Dois reparos aleatórios por corrida, cada um recupera até 25 pontos de dano do componente mais afetado.
