@@ -7,3 +7,6 @@ Terrain normals corrected, subdivided terrain, textured shoulders, continuous di
 
 ## 0.3.0
 Independent dynamics module reborn-physics.js: fixed 120 Hz steps, distinct mass/drive/brake/traction profiles, friction-circle approximation, grade, drag, lateral slip, sprung visual body roll/pitch/heave, smooth camera and surface HUD. Isolated numerical test: 10 s Rally acceleration 44.62 m/s; after 2 s braking 25.78 m/s; 5 s gravel 26.91 m/s vs grass 23.12 m/s; finite state. GLB wheel articulation and actual mobile rendering not verified. No opponents or multiplayer yet.
+
+## 0.4.0
+Six-driver competition, GLB rivals, countdown, lane selection, contact separation, impulse and sectional damage, finish ranking. Numerical flat-track test reached three finishers; remaining AI drivers lagged significantly and require tuning. Rear impact test separated cars to 4.425 m and registered 30% damage in impacted sections. Syntax validated; visual rendering, AI balance, mobile FPS and GLB deformation remain unverified.
