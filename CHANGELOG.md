@@ -1,5 +1,10 @@
 # Histórico
 
+## 0.13.0
+- Controles de pausa e reinício com confirmação e preservação de danos na carreira.
+- Duelo WebRTC experimental para dois jogadores, sinalização manual, posição remota e comparação de resultados, sem alterações na carreira.
+- Validação sintática JavaScript; teste de conexão entre aparelhos e deploy Pages pendentes.
+
 ## 0.12.0
 - Showroom WebGL com buffer de profundidade, geometria de rodas sem faces sobrepostas, remoção de detalhes coplanares e triângulos degenerados.
 - Textura de terreno de 64×64 com mipmaps, iluminação e paleta mais discretas; redução de resolução, faixas de terreno e efeitos no modo leve.
