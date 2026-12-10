@@ -1,5 +1,9 @@
 # Histórico
 
+## 0.17.2
+- Corrigida colisão de nomes entre accept() dos sensores e accept() do multiplayer. Funções renomeadas e chamadas revisadas.
+- Teste de regressão isolado com dados reais de orientação e aceleração: três leituras válidas e variação angular confirmada. Homologação física pendente.
+
 ## 0.17.1
 - Autorizações de movimento e orientação em gestos separados, prioridade ao acelerômetro, cálculo de inclinação por vetor de gravidade e preservação do neutro ao largar.
 - Sintaxe e cálculo angular com amostra real verificados. Homologação física no jogo pendente.
