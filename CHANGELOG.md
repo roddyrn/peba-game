@@ -1,5 +1,11 @@
 # Histórico
 
+## 0.10.0
+- Doze perfis de veículo, incluindo clássico boxer, esportivo traseiro, roadster, hot rod V8, monoposto e buggy tubular.
+- Malhas externas de 334–446 triângulos e variantes simplificadas de 202–284; pneus de diâmetros e larguras distintos, detalhes de cockpit, motor, teto solar e pintura.
+- Textura procedural de terreno com variações pseudoaleatórias, remoção de faixas senoidais e suavização do relevo lateral.
+- Sintaxe e coordenadas das malhas verificadas; FPS e aparência em dispositivos reais ainda pendentes.
+
 ## 0.9.0
 - Garagem com navegação por abas, câmera superior e rotação por arraste.
 - Malhas abertas com 694–734 triângulos e LOD de 196 triângulos para adversários.
