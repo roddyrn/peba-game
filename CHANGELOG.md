@@ -1,5 +1,10 @@
 # Histórico
 
+## 0.16.2
+- Tela multiplayer simplificada: Criar sala e Ler QR Code; nickname solicitado no fluxo, convite gerado automaticamente, resposta interpretada sem botão de aceitar.
+- Convite pendente preservado; mensagens de erro específicas; leitor QR local com fallback jsQR para iOS; opções avançadas recolhidas.
+- Sintaxe verificada; conexão e leitura em dispositivos reais pendentes.
+
 ## 0.16.1
 - Reparos 75% mais baratos, upgrades 35% mais baratos em todos os níveis, arredondamento em moedas inteiras.
 - Oficina identifica veículo selecionado; upgrades e danos permanecem individuais e todos os carros disponíveis no single player. Progresso existente preservado.
