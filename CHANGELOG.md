@@ -1,5 +1,10 @@
 # Histórico
 
+## 0.21.0
+- Prova de conceito GLB externo CC0 Rally Car (tevy.dev, v1), LOD0 garagem, LOD1 corrida alta, LOD2 corrida leve/adversários. Temporariamente compartilhado entre classes; fallback procedural em caso de falha. Dependências externas e orientação visual ainda não homologadas. Danos físicos preservados, deformação visual GLB e rodas animadas pendentes.
+- Patagônia: tentativa de carregar textura fotográfica gravel_road da Poly Haven (CC0), com fallback. Demais pistas ainda usam materiais anteriores.
+- Sintaxe validada; downloads e renderização no navegador não confirmados.
+
 ## 0.20.0
 - Novas malhas curvas procedurais independentes para 12 classes de veículos no Babylon.js; dimensões físicas preservadas. Ainda não são assets GLB profissionais.
 - Motor avançado habilitado nos oito circuitos; exclusão de montanhas próximas ao corredor da pista, câmera revisada, regras costeiras compartilhadas, barcos e embarcações.
