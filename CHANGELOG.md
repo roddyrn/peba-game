@@ -1,5 +1,10 @@
 # Histórico
 
+## 0.14.0
+- Servidor LAN sem dependências, salas listadas, até dez jogadores, elenco fixado na primeira largada, prontidão obrigatória e histórico persistente.
+- Removida a sinalização manual por convite. Modo individual permanece no Pages.
+- Teste lógico de elenco e ausência executado; integração em dispositivos reais pendente.
+
 ## 0.13.0
 - Controles de pausa e reinício com confirmação e preservação de danos na carreira.
 - Duelo WebRTC experimental para dois jogadores, sinalização manual, posição remota e comparação de resultados, sem alterações na carreira.
