@@ -13,3 +13,6 @@ A branch `teste` é destinada às alterações; `main` contém a base de referê
 
 ## Versão 0.5.0
 Acesso: https://roddyrn.github.io/peba-game/ — HUD responsivo, ajustes de direção por inclinação e efeitos gráficos. Testes em aparelhos reais pendentes.
+
+## 0.6.0
+Campeonato de seis etapas; termine entre os três primeiros para liberar a próxima. Danos e reparos por veículo persistem localmente. A inversão de eixo horizontal pode ser configurada na garagem.
