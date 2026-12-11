@@ -10,3 +10,6 @@ Independent dynamics module reborn-physics.js: fixed 120 Hz steps, distinct mass
 
 ## 0.4.0
 Six-driver competition, GLB rivals, countdown, lane selection, contact separation, impulse and sectional damage, finish ranking. Numerical flat-track test reached three finishers; remaining AI drivers lagged significantly and require tuning. Rear impact test separated cars to 4.425 m and registered 30% damage in impacted sections. Syntax validated; visual rendering, AI balance, mobile FPS and GLB deformation remain unverified.
+
+## 0.5.0
+Independent reborn-sensors.js: separate permission gestures, gravity-vector roll, orientation fallback, calibration, persisted sensitivity/response/invert, manual override, stale-data fallback, diagnostics and pause settings. Numerical test using earlier iPhone gravity sample and synthetic changed reading passed direction inversion and stale fallback. Syntax checked; physical Android/iOS verification pending.
