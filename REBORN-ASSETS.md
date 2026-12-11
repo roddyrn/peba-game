@@ -19,3 +19,6 @@ Persistent career module, $500 initial balance, six finishing prizes, sectional 
 
 ## 0.7.0
 Weather module: deterministic dry, rain and variable evening presets by stage; fog, sunlight, wet surface roughness/tint, local rain and dust particle systems, 512px dynamic vehicle shadows, HUD and common traction factor. Isolated tests: dry grip 1.0, rainy grip 0.7705; braking from 30 m/s for one second produced 20.5824 m/s dry and 22.7437392 m/s wet. Syntax checked. Babylon scene execution, shadows and particle appearance, mobile FPS and texture availability not device-tested. No actual planar reflections or HDR environment maps yet.
+
+## 0.8.0
+Experimental two-player LAN duel via WebRTC data channel without signaling service. Bidirectional QR or copy/paste exchange, readiness, asset-loading barrier, synchronized countdown, position updates at 10 Hz, shared finish ranking, heartbeat and disconnect handling. Individual career isolated; multiplayer uses stock mechanical profiles. No network-authoritative collisions, persistent multiplayer championship or more than two humans yet. JavaScript syntax checked; real peer connection, QR scan, synchronized launch and performance not homologated.
