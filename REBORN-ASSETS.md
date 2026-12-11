@@ -13,3 +13,6 @@ Six-driver competition, GLB rivals, countdown, lane selection, contact separatio
 
 ## 0.5.0
 Independent reborn-sensors.js: separate permission gestures, gravity-vector roll, orientation fallback, calibration, persisted sensitivity/response/invert, manual override, stale-data fallback, diagnostics and pause settings. Numerical test using earlier iPhone gravity sample and synthetic changed reading passed direction inversion and stale fallback. Syntax checked; physical Android/iOS verification pending.
+
+## 0.6.0
+Persistent career module, $500 initial balance, six finishing prizes, sectional repairs, five mechanical upgrades with three levels, physics integration, three unlockable Patagonia layouts and local race history. Isolated economy test verified repair, upgrade, first-place reward, stage unlock and duplicate-payment prevention. Syntax validated. Browser integration, persistence on real devices and visual quality remain unverified. Stages reuse the Patagonia environment; GLB visual deformation remains pending.
