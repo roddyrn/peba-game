@@ -16,3 +16,6 @@ Independent reborn-sensors.js: separate permission gestures, gravity-vector roll
 
 ## 0.6.0
 Persistent career module, $500 initial balance, six finishing prizes, sectional repairs, five mechanical upgrades with three levels, physics integration, three unlockable Patagonia layouts and local race history. Isolated economy test verified repair, upgrade, first-place reward, stage unlock and duplicate-payment prevention. Syntax validated. Browser integration, persistence on real devices and visual quality remain unverified. Stages reuse the Patagonia environment; GLB visual deformation remains pending.
+
+## 0.7.0
+Weather module: deterministic dry, rain and variable evening presets by stage; fog, sunlight, wet surface roughness/tint, local rain and dust particle systems, 512px dynamic vehicle shadows, HUD and common traction factor. Isolated tests: dry grip 1.0, rainy grip 0.7705; braking from 30 m/s for one second produced 20.5824 m/s dry and 22.7437392 m/s wet. Syntax checked. Babylon scene execution, shadows and particle appearance, mobile FPS and texture availability not device-tested. No actual planar reflections or HDR environment maps yet.
