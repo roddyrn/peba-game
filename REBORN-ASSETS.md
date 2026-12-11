@@ -22,3 +22,6 @@ Weather module: deterministic dry, rain and variable evening presets by stage; f
 
 ## 0.8.0
 Experimental two-player LAN duel via WebRTC data channel without signaling service. Bidirectional QR or copy/paste exchange, readiness, asset-loading barrier, synchronized countdown, position updates at 10 Hz, shared finish ranking, heartbeat and disconnect handling. Individual career isolated; multiplayer uses stock mechanical profiles. No network-authoritative collisions, persistent multiplayer championship or more than two humans yet. JavaScript syntax checked; real peer connection, QR scan, synchronized launch and performance not homologated.
+
+## 0.9.0
+Adaptive graphics, scene-local asset cloning, throttled HUD, graphical diagnostics, WebGL context-loss reporting, AI steering/pace tuning and start acknowledgment. Isolated AI test with stationary player: 5/5 bots finished dry stage, 3/5 rainy stage, 5/5 evening stage. Syntax validated. Real browser/mobile performance, WebRTC/QR, rendering and remaining AI issues still require homologation; no claim of final production readiness.
