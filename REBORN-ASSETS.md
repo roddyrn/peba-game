@@ -25,3 +25,6 @@ Experimental two-player LAN duel via WebRTC data channel without signaling servi
 
 ## 0.9.0
 Adaptive graphics, scene-local asset cloning, throttled HUD, graphical diagnostics, WebGL context-loss reporting, AI steering/pace tuning and start acknowledgment. Isolated AI test with stationary player: 5/5 bots finished dry stage, 3/5 rainy stage, 5/5 evening stage. Syntax validated. Real browser/mobile performance, WebRTC/QR, rendering and remaining AI issues still require homologation; no claim of final production readiness.
+
+## 1.0.0
+Initial feature consolidation: finish banner and checkered flags, 3D podium using existing GLB vehicles, local-career winner-only 6.5-second celebration, firework and champagne spray particle effects, race overview minimap, synthesized engine/slip/impact/countdown audio with mute preference, interface styling. Existing economy retained. Syntax validation only; browser audio, 3D podium, visual effects and mobile multiplayer require real-device testing. Multiplayer results remain a separate ranking screen, not the career podium. Not a production certification.
